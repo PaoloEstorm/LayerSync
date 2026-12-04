@@ -2,7 +2,7 @@
 
 <img width="384" height="384" alt="layerSync_Icon" src="https://github.com/user-attachments/assets/1ad6c738-9f5d-45ee-a44e-1683450cfcf3" />
 
-Mirrors [layerling](https://github.com/henmedia/layerling) projects and settings into a folder you choose!
+Chromium extension to mirror [layerling](https://github.com/henmedia/layerling) projects and settings into a folder you choose, so you can pick up on another computer!
 
 ## Features
 
