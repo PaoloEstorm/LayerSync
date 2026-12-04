@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><img src="icons/icon32.png" alt=""><h1>LayerSync <span id="ver"></span></h1></header>
+
+  <section id="status">
+    <div class="row"><span>Folder</span><b id="folder">–</b></div>
+    <div class="row"><span>Last save</span><b id="last">–</b></div>
+    <div id="msg"></div>
+  </section>
+
+  <section class="actions">
+    <button id="save">Save now</button>
+    <button id="load">Reload data</button>
+    <button id="choose">Change folder</button>
+  </section>
+
+  <section>
+    <h2>Save delay</h2>
+    <div class="seg" id="delay">
+      <button data-v="1000">1 s</button><button data-v="2000">2 s</button><button data-v="4000">4 s</button><button data-v="8000">8 s</button>
+    </div>
+    <p class="hint">Quiet time after the last change before writing to the folder.</p>
+    <label class="check"><input type="checkbox" id="onlyChanged"> Smart save</label>
+    <p class="hint">Writes only what changed, and only if something changed. Off: every save rewrites all files.</p>
+  </section>
+
+  <section>
+    <h2>Widget colour</h2>
+    <div class="colors">
+      <input type="color" id="color">
+      <div id="swatches">
+        <button data-c="#fefaf5" style="background:#fefaf5" title="cream"></button><button data-c="#3a5053" style="background:#3a5053" title="petrol"></button><button data-c="#2b2b2b" style="background:#2b2b2b" title="graphite"></button><button data-c="#22384a" style="background:#22384a" title="navy"></button><button data-c="#4b3a52" style="background:#4b3a52" title="plum"></button><button data-c="#f07c1c" style="background:#f07c1c" title="orange"></button><button data-c="#d9dedf" style="background:#d9dedf" title="light"></button>
+      </div>
+      <button id="resetColor">reset</button>
+    </div>
+  </section>
+
+  <p id="note"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
