@@ -14,7 +14,7 @@ Chromium extension to mirror [layerling](https://github.com/henmedia/layerling) 
 - **Built into layerling's toolbar:** a compact widget sits next to layerling's own controls, shows when the last save happened, and animates on every save.
 - **Customisable:** save delay, Smart save and widget colour are all set from the extension's menu.
 
-![widget-save-animation](widget-save-animation.gif)
+![widget-save-animation](Graphics/widget-save-animation.gif)
 
 ## Requirements and limitations
 
