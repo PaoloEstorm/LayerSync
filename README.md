@@ -9,7 +9,7 @@ Chromium extension to mirror [layerling](https://github.com/henmedia/layerling) 
 - **Saves everything to a folder:** all your designs, thumbnails and layerling settings are mirrored into a folder you pick.
 - **Saves automatically:** a couple of seconds after you stop editing, LayerSync writes the changes to the folder. It also saves when you switch tab or minimise the window.
 - **Smart save:** only the parts that really changed are rewritten, and nothing is written at all if nothing changed, so your cloud drive isn't kept busy.
-- **Loads automatically:** open layerling on another computer and LayerSync loads the newer data from the folder before layerling starts.
+- **Loads automatically:** open [layerling](https://layerling.com/) on another computer and LayerSync loads the newer data from the folder before [layerling](https://layerling.com/) starts.
 - **Safe:** nothing is replaced until every file in the folder has been checked. If your cloud drive is still syncing, or both computers changed something, LayerSync stops and asks instead of guessing.
 - **Built into layerling's toolbar:** a compact widget sits next to layerling's own controls, shows when the last save happened, and animates on every save.
 - **Customisable:** save delay, Smart save and widget colour are all set from the extension's menu.
@@ -32,6 +32,6 @@ Chromium extension to mirror [layerling](https://github.com/henmedia/layerling) 
 
 ## First run
 
-1. In layerling, click **set folder** in the widget.
+1. In [layerling](https://layerling.com/), click **set folder** in the widget.
 2. Choose the folder to sync with, for example a `LayerSync` folder inside your Google Drive.
 3. When Chrome asks for access, allow it. If Chrome offers **"Allow on every visit"**, choose it: LayerSync can then reconnect by itself after the browser restarts.
