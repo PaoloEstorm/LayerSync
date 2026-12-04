@@ -4,6 +4,8 @@
 
 Chromium extension to mirror [layerling](https://github.com/henmedia/layerling) projects and settings into a folder you choose, so you can pick up on another computer!
 
+![widget-save-animation](widget-save-animation.gif)
+
 ## Features
 
 - **Saves everything to a folder:** all your designs, thumbnails and layerling settings are mirrored into a folder you pick.
