@@ -37,3 +37,14 @@ Chromium extension to mirror [layerling](https://github.com/henmedia/layerling) 
 1. In [layerling](https://layerling.com/), click **set folder** in the widget.
 2. Choose the folder to sync with, for example a `LayerSync` folder inside your Google Drive.
 3. When Chrome asks for access, allow it. If Chrome offers **"Allow on every visit"**, choose it: LayerSync can then reconnect by itself after the browser restarts.
+
+> [!NOTE]
+> **LayerSync is an independent project.** It is not made, endorsed or supported by layerling or its developer.
+> It only saves and loads layerling's data; it does not change how layerling itself works.
+> 
+> **Issue here only if LayerSync is involved:** saving, loading, the sync folder, the widget or the extension's menu.
+> 
+> For anything about layerling itself please use [layerling's own issue tracker](https://github.com/henmedia/layerling/issues).
+> 
+> Not sure which one is at fault? Turn LayerSync off in `chrome://extensions` and try again:
+> if the problem is still there, it belongs to layerling.
