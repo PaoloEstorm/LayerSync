@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><img src="icons/icon32.png" alt=""><h1>LayerSync <span id="ver"></span></h1></header>
+
+  <div id="upd" hidden><span><span data-i18n="new_version"></span> <b id="updVer"></b></span><a id="updLink" target="_blank" rel="noopener"><span data-i18n="download"></span> ↓</a></div>
+
+  <section id="status">
+    <div class="row"><span data-i18n="folder"></span><b id="folder">–</b></div>
+    <div class="row"><span data-i18n="last_save"></span><b id="last">–</b></div>
+    <div id="msg"></div>
+  </section>
+
+  <section class="actions">
+    <button id="save" data-i18n="p_save_now"></button>
+    <button id="load" data-i18n="p_reload"></button>
+    <button id="choose"></button>
+  </section>
+
+  <section>
+    <h2 data-i18n="save_interval"></h2>
+    <div class="seg" id="delay">
+      <button data-v="1000">1 s</button><button data-v="2000">2 s</button><button data-v="4000">4 s</button><button data-v="8000">8 s</button>
+    </div>
+    <label class="check"><input type="checkbox" id="onlyChanged"> <span data-i18n="smart_save"></span></label>
+    <p class="hint" data-i18n="smart_hint"></p>
+  </section>
+
+  <section>
+    <h2 data-i18n="widget_colour"></h2>
+    <div class="colors">
+      <input type="color" id="color">
+      <div id="swatches">
+        <button data-c="#fefaf5" style="background:#fefaf5" title="cream"></button><button data-c="#3a5053" style="background:#3a5053" title="petrol"></button><button data-c="#2b2b2b" style="background:#2b2b2b" title="graphite"></button><button data-c="#22384a" style="background:#22384a" title="navy"></button><button data-c="#4b3a52" style="background:#4b3a52" title="plum"></button><button data-c="#f07c1c" style="background:#f07c1c" title="orange"></button><button data-c="#d9dedf" style="background:#d9dedf" title="light"></button>
+      </div>
+      <button id="resetColor" data-i18n="reset"></button>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-i18n="language"></h2>
+    <select id="lang"></select>
+  </section>
+
+  <p id="note"></p>
+  <script src="i18n.js"></script>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
